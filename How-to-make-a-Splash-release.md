@@ -31,6 +31,8 @@ Then update automated Splash Docker builds:
 2. Find a row with Docker Tag Name == 'latest'; change tag name to latest version number (e.g. 2.1);
 3. Create a new automated build for the release: Docker tag should be equal to git tag (e.g. 2.1 and 2.1).
 
+*TODO: use new DockerHub sourceref feature*
+
 Then update Splash-Jupyter Docker builds:
 
 1. Create a new git branch named A.B.x for the new release (e.g. 2.1.x).
@@ -39,3 +41,4 @@ Then update Splash-Jupyter Docker builds:
 4. Find a row with Docker Tag Name == 'latest'; change branch name to match latest version number (e.g. 2.1.x);
 5. Create a new automated build for the release: git branch should be the release branch (e.g. 2.1.x), docker tag name should be version number (e.g. 2.1), Dockerfile location should be "/dockerfiles/splash-jupyter".
 
+*TODO: use new DockerHub sourceref feature*
