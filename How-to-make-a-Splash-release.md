@@ -22,8 +22,8 @@ Add git tag to the last commit; it should be exactly the same as new version num
 
 After versions are updated, make a new PyPI release:
 
-1. `python sdist upload`
-2. `python bdist_wheel upload`
+1. `python setup.py sdist upload`
+2. `python setup.py bdist_wheel upload`
 
 Then update automated Splash Docker builds:
 
