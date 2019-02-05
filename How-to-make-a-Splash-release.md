@@ -20,6 +20,8 @@ Commit version number changes (e.g. 'bump version to 3.3').
 
 Add git tag to the last commit; it should be exactly the same as new version number (e.g. 3.3).
 
+Push changes to github.
+
 After versions are updated, make a new PyPI release:
 
 1. `python setup.py sdist bdist_wheel`
