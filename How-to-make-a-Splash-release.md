@@ -30,7 +30,7 @@ After versions are updated, make a new PyPI release:
 
 Then update automated Splash Docker builds:
 
-1. Go to https://hub.docker.com/r/scrapinghub/splash/~/settings/automated-builds/
+1. Go to https://cloud.docker.com/u/scrapinghub/repository/docker/scrapinghub/splash/hubbuilds
 2. Find a row with Docker Tag Name == 'latest'; change tag name to latest version number (e.g. 3.3); click "Save Changes" and then "Trigger Build".
 3. ~~Create a new automated build for the release: Docker tag should be equal to git tag (e.g. 3.3 and 3.3).~~ (this should be handled by new DockerHub 'sourceref' feature')
 
