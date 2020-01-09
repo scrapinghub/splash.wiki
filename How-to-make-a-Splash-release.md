@@ -8,7 +8,7 @@ Check before release:
 4. Splash-Jupyter [build](https://hub.docker.com/r/scrapinghub/splash-jupyter/builds/) is successful on DockerHub.
 5. Run `python setup.py sdist` and check that all files are included; pay special attention to css/js/Lua files.
 
-Use [`bumpversion`](install with `pip` first if needed) to create a commit that upgrades the version number as needed in the code, and tags that commit with the version number.
+Use [`bumpversion`](https://pypi.org/project/bumpversion/) to create a commit that upgrades the version number as needed in the code, and tags that commit with the version number.
 
 Push changes to Github. Make sure you push the tag as well.
 
