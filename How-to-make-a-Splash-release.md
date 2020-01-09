@@ -1,4 +1,6 @@
-(these notes are for maintainers)
+Note: these notes are for maintainers.
+
+# Prepare
 
 Check before release:
 
@@ -8,9 +10,15 @@ Check before release:
 4. Splash-Jupyter [build](https://hub.docker.com/r/scrapinghub/splash-jupyter/builds/) is successful on DockerHub.
 5. Run `python setup.py sdist` and check that all files are included; pay special attention to css/js/Lua files.
 
+
+# GitHub
+
 Use [`bumpversion`](https://pypi.org/project/bumpversion/) to create a commit that upgrades the version number as needed in the code, and tags that commit with the version number.
 
-Push changes to Github. Make sure you push the tag as well.
+Push changes to GitHub. Make sure you push the tag as well.
+
+
+# PyPI 
 
 After versions are updated, make a new PyPI release:
 
@@ -18,11 +26,17 @@ After versions are updated, make a new PyPI release:
 2. `twine upload dist/splash-3.3.tar.gz` (find .tar.gz file created at step 1)
 3. `twine upload dist/splash-3.3-py3-none-any.whl` (find a .whl file created at step 1)
 
+
+# Splash @ Docker Hub
+
 Then update automated Splash Docker builds:
 
 1. Go to https://cloud.docker.com/u/scrapinghub/repository/docker/scrapinghub/splash/hubbuilds
 2. Find a row with Docker Tag Name == 'latest'; change tag name to latest version number (e.g. 3.3); click "Save Changes" and then "Trigger Build".
 3. ~~Create a new automated build for the release: Docker tag should be equal to git tag (e.g. 3.3 and 3.3).~~ (this should be handled by new DockerHub 'sourceref' feature')
+
+
+# Splash-Jupyter @ Docker Hub
 
 Then update Splash-Jupyter Docker builds. If you're doing a minor/major release (e.g. 3.3):
 
