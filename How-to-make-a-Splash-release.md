@@ -8,19 +8,9 @@ Check before release:
 4. Splash-Jupyter [build](https://hub.docker.com/r/scrapinghub/splash-jupyter/builds/) is successful on DockerHub.
 5. Run `python setup.py sdist` and check that all files are included; pay special attention to css/js/Lua files.
 
-Update version numbers in:
+Use [`bumpversion`](install with `pip` first if needed) to create a commit that upgrades the version number as needed in the code, and tags that commit with the version number.
 
-1. [changelog](https://github.com/scrapinghub/splash/blob/master/CHANGES.rst);
-2. [`__init__.py`](https://github.com/scrapinghub/splash/blob/master/splash/__init__.py);
-3. [docs/conf.py](https://github.com/scrapinghub/splash/blob/master/docs/conf.py).
-
-*TODO: automate it with bumpversion*
-
-Commit version number changes (e.g. 'bump version to 3.3').
-
-Add git tag to the last commit; it should be exactly the same as new version number (e.g. 3.3).
-
-Push changes to github.
+Push changes to Github. Make sure you push the tag as well.
 
 After versions are updated, make a new PyPI release:
 
