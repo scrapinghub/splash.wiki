@@ -34,6 +34,7 @@ Then update automated Splash Docker builds:
 1. Wait for the corresponding [Docker Hub Splash build](https://hub.docker.com/repository/docker/scrapinghub/splash/timeline) to finish.
 2. In the [automated build configuration page](https://hub.docker.com/repository/docker/scrapinghub/splash/builds/edit) update the `latest` Docker tag to point to new source tag (add a new entry, delete the old one and select *Save*)
 3. In the [Builds tab](https://hub.docker.com/repository/docker/scrapinghub/splash/builds), select *Trigger* on the row with `latest` as Source tag.
+4. Wait for that [Docker Hub Splash build](https://hub.docker.com/repository/docker/scrapinghub/splash/timeline) to finish.
 
 
 # Splash-Jupyter @ Docker Hub
