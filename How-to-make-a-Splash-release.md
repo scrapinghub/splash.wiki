@@ -27,17 +27,20 @@ After versions are updated, make a new PyPI release:
 3. `twine upload dist/splash-3.3-py3-none-any.whl` (find a .whl file created at step 1)
 
 
-# Splash @ Docker Hub
+# Docker Hub
 
-Then update automated Splash Docker builds:
+Update the new version Splash Docker tag:
 
-1. Wait for the corresponding [Docker Hub Splash build](https://hub.docker.com/repository/docker/scrapinghub/splash/timeline) to finish.
-2. In the [automated build configuration page](https://hub.docker.com/repository/docker/scrapinghub/splash/builds/edit) update the `latest` Docker tag to point to new source tag (add a new entry, delete the old one and select *Save*)
-3. In the [Builds tab](https://hub.docker.com/repository/docker/scrapinghub/splash/builds), select *Trigger* on the row with `latest` as Source tag.
-4. Wait for that [Docker Hub Splash build](https://hub.docker.com/repository/docker/scrapinghub/splash/timeline) to finish.
+1. Wait for the [Docker Hub Splash build](https://hub.docker.com/repository/docker/scrapinghub/splash/timeline) of the new version tag to finish.
+2. Run `docker run scrapinghub/splash:<new version tag> --version` locally and check that the output is the new version.
 
+Update the `latest` Splash Docker tag:
 
-# Splash-Jupyter @ Docker Hub
+1. In the [automated build configuration page](https://hub.docker.com/repository/docker/scrapinghub/splash/builds/edit) update the `latest` Docker tag to point to new source tag (add a new entry, delete the old one and select *Save*)
+2. In the [Builds tab](https://hub.docker.com/repository/docker/scrapinghub/splash/builds), select *Trigger* on the row with `latest` as Source tag.
+3. Wait for that [Docker Hub Splash build](https://hub.docker.com/repository/docker/scrapinghub/splash/timeline) to finish.
+4. Run `docker rmi -f scrapinghub/splash` locally to remove the previous `latest` image from your system.
+5. Run `docker run scrapinghub/splash:latest --version` locally and check that the output is the new version.
 
 Then update Splash-Jupyter Docker builds. If you're doing a minor/major release (e.g. 3.3):
 
