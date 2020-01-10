@@ -32,9 +32,7 @@ After versions are updated, make a new PyPI release:
 Then update automated Splash Docker builds:
 
 1. Wait for the corresponding [Docker Hub Splash build](https://hub.docker.com/repository/docker/scrapinghub/splash/timeline) to finish.
-2. Go to https://cloud.docker.com/u/scrapinghub/repository/docker/scrapinghub/splash/hubbuilds
-3. Find a row with Docker Tag Name == 'latest'; change tag name to latest version number (e.g. 3.3); click "Save Changes" and then "Trigger Build".
-4. ~~Create a new automated build for the release: Docker tag should be equal to git tag (e.g. 3.3 and 3.3).~~ (this should be handled by new DockerHub 'sourceref' feature')
+2. In the [automated build configuration page](https://hub.docker.com/repository/docker/scrapinghub/splash/builds/edit) update the `latest` Docker tag to point to new source tag (add a new entry, delete the old one and select *Save*)
 
 
 # Splash-Jupyter @ Docker Hub
