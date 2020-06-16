@@ -36,8 +36,8 @@ Update the new version Splash Docker tag:
 
 Update the `latest` Splash Docker tag:
 
-1. In the [automated build configuration page](https://hub.docker.com/repository/docker/scrapinghub/splash/builds/edit) update the `latest` Docker tag to point to new source tag (add a new entry, delete the old one and select *Save*)
-2. In the [Builds tab](https://hub.docker.com/repository/docker/scrapinghub/splash/builds), select *Trigger* on the row with `latest` as Source tag.
+1. In the [automated build configuration page](https://hub.docker.com/repository/docker/scrapinghub/splash/builds/edit) update the `latest` Docker tag to point to new source tag (add a new entry, delete the old one and select **Save**)
+2. In the [Builds tab](https://hub.docker.com/repository/docker/scrapinghub/splash/builds), select *Trigger* on the row with `latest` as **Docker Tag**.
 3. Wait for that [Splash build](https://hub.docker.com/repository/docker/scrapinghub/splash/timeline) to finish.
 4. Run `docker rmi -f scrapinghub/splash` locally to remove the previous `latest` image from your system.
 5. Run `docker run scrapinghub/splash:latest --version` locally and check that the output is the new version.
