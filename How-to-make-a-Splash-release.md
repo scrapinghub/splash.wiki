@@ -13,7 +13,7 @@ Check before release:
 
 # GitHub
 
-Use [`bumpversion`](https://pypi.org/project/bumpversion/) to create a commit that upgrades the version number as needed in the code, and tags that commit with the version number.
+Use [bump2version](https://pypi.python.org/pypi/bump2version) to create a commit that upgrades the version number as needed in the code, and tags that commit with the version number.
 
 Push changes to GitHub. Make sure you push the tag as well.
 
