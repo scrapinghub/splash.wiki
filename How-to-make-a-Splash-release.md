@@ -46,7 +46,7 @@ Then update Splash-Jupyter Docker builds. If you're doing a minor/major release 
 
 1. Create a new git branch named A.B.x for the new release (e.g. 3.3.x).
 2. Add a change like [this](https://github.com/scrapinghub/splash/commit/21055f5c58cb23a641473d69d10dbc182bf22791) to this branch - update FROM directive in [dockerfiles/splash-jupyter/Dockerfile](https://github.com/scrapinghub/splash/blob/master/dockerfiles/splash-jupyter/Dockerfile) to use latest Splash release version; push it to github;
-3. Go to https://hub.docker.com/repository/docker/scrapinghub/splash-jupyter/builds ;
+3. Go to https://hub.docker.com/repository/docker/scrapinghub/splash-jupyter/builds/edit ;
 4. Find a row with Docker Tag Name == 'latest'; change branch name to match latest version number (e.g. 3.3.x); click "Trigger Build".
 5. Create a new automated build for the release: git branch should be the release branch (e.g. 3.3.x), docker tag name should be version number (e.g. 3.3), Dockerfile location should be "/dockerfiles/splash-jupyter".
 
